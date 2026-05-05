@@ -1,0 +1,31 @@
+# Generated files
+your-system-prompt.md
+
+# Environment / secrets
+.env
+claude-code/.env
+
+# User's running events database (contains real company event data)
+claude-code/analysed_events.json
+
+# Daily output (don't commit your actual reports)
+claude-code/daily-reports/*.md
+claude-code/cron.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+
+# User-specific config (replace template defaults)
+config/01-company.md
+config/02-icp.md
+config/03-verticals.md
+config/04-competitors.md
+config/05-priorities.md
+
+# But keep the empty config dir + placeholder
+!config/.gitkeep
